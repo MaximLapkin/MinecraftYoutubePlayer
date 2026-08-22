@@ -2,52 +2,57 @@ package com.myoutube.minecraftyoutubeplayer.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import com.myoutube.minecraftyoutubeplayer.client.gui.YoutubeMainScreen;
-import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;
-import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceLocation;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.client.event.ClientTickEvent;
+import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class MinecraftyoutubeplayerClient implements ClientModInitializer {
+@Mod(value = MinecraftyoutubeplayerClient.MOD_ID, dist = Dist.CLIENT)
+@EventBusSubscriber(value = Dist.CLIENT, bus = EventBusSubscriber.Bus.MOD)
+public class MinecraftyoutubeplayerClient {
     public static final String MOD_ID = "minecraftyoutubeplayer";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-    public static KeyMapping.Category CATEGORY;
     public static KeyMapping openYoutubeKey;
 
-    @Override
-    public void onInitializeClient() {
-
+    public MinecraftyoutubeplayerClient(ModContainer modContainer) {
+        LOGGER.info("MinecraftYoutubePlayer загружен! MC 1.21.1 NeoForge");
         com.myoutube.minecraftyoutubeplayer.client.feature.GYoutube.init();
         com.myoutube.minecraftyoutubeplayer.client.ModConfig.load();
-        // Сохраняем настройки при выходе из игры
-        net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STOPPING.register(
-                client -> com.myoutube.minecraftyoutubeplayer.client.ModConfig.save());
+    }
 
-        LOGGER.info("MinecraftYoutubePlayer загружен! MC 26.2");
-
-        CATEGORY = KeyMapping.Category.register(
-                Identifier.fromNamespaceAndPath(MOD_ID, "main")
+    @SubscribeEvent
+    public static void registerKeyMappings(RegisterKeyMappingsEvent event) {
+        var category = KeyMapping.Category.create(
+                ResourceLocation.fromNamespaceAndPath(MOD_ID, "main")
         );
 
-        openYoutubeKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+        openYoutubeKey = new KeyMapping(
                 "key.minecraftyoutubeplayer.open",
                 InputConstants.Type.KEYSYM,
                 InputConstants.KEY_Y,
-                CATEGORY
-        ));
+                category
+        );
+        event.register(openYoutubeKey);
+    }
 
-        ClientTickEvents.END_CLIENT_TICK.register(client -> {
-            while (openYoutubeKey.consumeClick()) {
-                LOGGER.info("Клавиша YouTube нажата! Открываем окно...");
+    @SubscribeEvent
+    public static void onClientTick(ClientTickEvent.Post event) {
+        var mc = net.minecraft.client.Minecraft.getInstance();
+        while (openYoutubeKey.consumeClick()) {
+            LOGGER.info("Клавиша YouTube нажата! Открываем окно...");
 
-                // Открываем наш экран
-                if (client.player != null) {
-                    client.setScreenAndShow(new YoutubeMainScreen());
-                }
+            // Открываем наш экран
+            if (mc.player != null) {
+                mc.setScreenAndShow(new YoutubeMainScreen());
             }
-        });
+        }
     }
 }

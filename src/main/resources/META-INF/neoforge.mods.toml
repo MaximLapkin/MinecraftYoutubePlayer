@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All-Rights-Reserved"
+
+[[mods]]
+modId="minecraftyoutubeplayer"
+version="${file.jarVersion}"
+displayName="MinecraftYoutubePlayer"
+description='''
+YouTube плеер для Minecraft
+'''
+authors=""
+logoFile="logo.png"
+
+[[dependencies.minecraftyoutubeplayer]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.248,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.minecraftyoutubeplayer]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mixins]]
+    config="minecraftyoutubeplayer.mixins.json"
+
+[[mixins]]
+    config="minecraftyoutubeplayer.client.mixins.json"

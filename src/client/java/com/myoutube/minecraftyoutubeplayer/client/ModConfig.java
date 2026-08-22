@@ -4,7 +4,8 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import net.fabricmc.loader.api.FabricLoader;
+import net.neoforged.fml.loading.ModLoadingContext;
+import net.neoforged.fml.util.ObfuscationReflectionHelper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -15,7 +16,16 @@ import java.util.List;
 
 public final class ModConfig {
     private static final Logger LOGGER = LoggerFactory.getLogger("minecraftyoutubeplayer");
-    private static final Path FILE = FabricLoader.getInstance().getConfigDir().resolve("minecraftyoutubeplayer.json");
+    private static Path FILE;
+    
+    static {
+        try {
+            var mcPath = net.minecraft.client.Minecraft.getInstance().gameDirectory.toPath();
+            FILE = mcPath.resolve("config").resolve("minecraftyoutubeplayer.json");
+        } catch (Exception e) {
+            FILE = Path.of("config", "minecraftyoutubeplayer.json");
+        }
+    }
 
     public static int miniX = 20;
     public static int miniY = 20;
@@ -66,6 +76,7 @@ public final class ModConfig {
 
     public static void save() {
         try {
+            Files.createDirectories(FILE.getParent());
             JsonObject json = new JsonObject();
             json.addProperty("miniX", miniX);
             json.addProperty("miniY", miniY);
