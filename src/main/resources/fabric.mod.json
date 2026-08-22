@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraftyoutubeplayer",
+  "version": "${version}",
+  "name": "MinecraftYoutubePlayer",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.myoutube.minecraftyoutubeplayer.client.MinecraftyoutubeplayerDataGenerator"
+    ],
+    "client": [
+      "com.myoutube.minecraftyoutubeplayer.client.MinecraftyoutubeplayerClient"
+    ]
+  },
+  "mixins": [
+    "minecraftyoutubeplayer.mixins.json",
+    {
+      "config": "minecraftyoutubeplayer.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
