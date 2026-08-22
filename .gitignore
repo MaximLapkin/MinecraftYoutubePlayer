@@ -1,28 +1,32 @@
 ```
-# Dependencies
-libs/
-lib/
-# Build artifacts
-build/
-dist/
-target/
-out/
 # Gradle
 .gradle/
-!gradle.properties
-# IDE
+build/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
-# Temp files
-*.tmp
-*.temp
-*.log
+
 # OS
 .DS_Store
 Thumbs.db
-# Local config
-local.properties
 ```
