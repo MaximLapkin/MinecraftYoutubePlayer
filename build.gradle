@@ -1,6 +1,7 @@
 plugins {
     id 'net.neoforged.gradle.userdev' version '7.0.170'
     id 'maven-publish'
+    id 'org.spongepowered.mixin' version '0.7-SNAPSHOT'
 }
 
 version = project.mod_version
@@ -111,6 +112,10 @@ tasks.withType(JavaCompile).configureEach {
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(21)
     withSourcesJar()
+}
+
+mixin {
+    config('minecraftyoutubeplayer.mixins.json')
 }
 
 jar {
