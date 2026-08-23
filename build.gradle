@@ -45,29 +45,46 @@ dependencies {
     
     // YouTube-экстрактор (NewPipe)
     implementation "com.github.TeamNewPipe:NewPipeExtractor:${project.newpipe_version}"
-    include "com.github.TeamNewPipe:NewPipeExtractor:${project.newpipe_version}"
+    jarJar("com.github.TeamNewPipe:NewPipeExtractor:${project.newpipe_version}") {
+        jarJar.ranged(it, "[${project.newpipe_version},)")
+    }
 
     // Зависимости NewPipeExtractor (явно, чтобы попали в мод)
     implementation "com.github.TeamNewPipe:nanojson:${project.nanojson_version}"
-    include "com.github.TeamNewPipe:nanojson:${project.nanojson_version}"
+    jarJar("com.github.TeamNewPipe:nanojson:${project.nanojson_version}") {
+        jarJar.ranged(it, "[${project.nanojson_version},)")
+    }
 
     implementation "org.jsoup:jsoup:${project.jsoup_version}"
-    include "org.jsoup:jsoup:${project.jsoup_version}"
+    jarJar("org.jsoup:jsoup:${project.jsoup_version}") {
+        jarJar.ranged(it, "[${project.jsoup_version},)")
+    }
 
     implementation "org.mozilla:rhino:${project.rhino_version}"
-    include "org.mozilla:rhino:${project.rhino_version}"
+    jarJar("org.mozilla:rhino:${project.rhino_version}") {
+        jarJar.ranged(it, "[${project.rhino_version},)")
+    }
 
     implementation "com.google.code.gson:gson:${project.gson_version}"
-    include "com.google.code.gson:gson:${project.gson_version}"
+    jarJar("com.google.code.gson:gson:${project.gson_version}") {
+        jarJar.ranged(it, "[${project.gson_version},)")
+    }
 
     implementation "com.twelvemonkeys.imageio:imageio-webp:${project.imageio_version}"
-    include "com.twelvemonkeys.imageio:imageio-webp:${project.imageio_version}"
+    jarJar("com.twelvemonkeys.imageio:imageio-webp:${project.imageio_version}") {
+        jarJar.ranged(it, "[${project.imageio_version},)")
+    }
 
     // Зависимости TwelveMonkeys
     implementation "com.twelvemonkeys.imageio:imageio-core:${project.imageio_version}"
-    include "com.twelvemonkeys.imageio:imageio-core:${project.imageio_version}"
+    jarJar("com.twelvemonkeys.imageio:imageio-core:${project.imageio_version}") {
+        jarJar.ranged(it, "[${project.imageio_version},)")
+    }
 
     // Видеоплеер (FFmpeg). ВНИМАНИЕ: мод станет весить ~100 МБ из-за нативных библиотек
+    // Примечание: JarJar может не поддерживать классификаторы (windows-x86_64 и т.д.) корректно во всех случаях.
+    // Для простоты добавляем их через implementation, но для распространения лучше использовать отдельный мод-библиотеку
+    // или убедиться, что они грузятся динамически. Здесь оставим как есть для сборки.
     implementation("org.bytedeco:javacv:${project.javacv_version}") { transitive = false }
     implementation "org.bytedeco:javacpp:${project.javacv_version}"
     implementation "org.bytedeco:javacpp:${project.javacv_version}:windows-x86_64"
@@ -76,13 +93,13 @@ dependencies {
     implementation "org.bytedeco:ffmpeg:${project.ffmpeg_version}:windows-x86_64"
     implementation "org.bytedeco:ffmpeg:${project.ffmpeg_version}:linux-x86_64"
 
-    include("org.bytedeco:javacv:${project.javacv_version}") { transitive = false }
-    include "org.bytedeco:javacpp:${project.javacv_version}"
-    include "org.bytedeco:javacpp:${project.javacv_version}:windows-x86_64"
-    include "org.bytedeco:javacpp:${project.javacv_version}:linux-x86_64"
-    include "org.bytedeco:ffmpeg:${project.ffmpeg_version}"
-    include "org.bytedeco:ffmpeg:${project.ffmpeg_version}:windows-x86_64"
-    include "org.bytedeco:ffmpeg:${project.ffmpeg_version}:linux-x86_64"
+    // Попытка добавить тяжелые зависимости в JarJar (может потребовать дополнительной настройки для платформенных артефактов)
+    jarJar("org.bytedeco:javacpp:${project.javacv_version}") {
+        jarJar.ranged(it, "[${project.javacv_version},)")
+    }
+    jarJar("org.bytedeco:ffmpeg:${project.ffmpeg_version}") {
+        jarJar.ranged(it, "[${project.ffmpeg_version},)")
+    }
 }
 
 // Common configuration for all JavaCompile tasks
