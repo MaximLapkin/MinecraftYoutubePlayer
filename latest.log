@@ -1,0 +1,566 @@
+[02:03:24] [main/INFO]: ModLauncher running: args [--username, Maxim_Lapka, --version, 1.21.1, --gameDir, C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik, --assetsDir, C:\Users\Max\AppData\Roaming\ModrinthApp\meta\assets, --assetIndex, 17, --uuid, b01d6351211e46b3ab26a06ecdcefb29, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, c4502edb-87c6-40cb-b595-64a280cf8906, --xuid, 0, --userType, msa, --versionType, release, --width, 854, --height, 480, --fml.neoForgeVersion, 21.1.248, --fml.fmlVersion, 4.0.43, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[02:03:24] [main/INFO]: JVM identified as Azul Systems, Inc. OpenJDK 64-Bit Server VM 21.0.12+8-LTS
+[02:03:24] [main/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.12 by Azul Systems, Inc.; OS Windows 11 arch amd64 version 10.0
+[02:03:26] [main/INFO]: Searching for graphics cards...
+[02:03:26] [main/INFO]: Found graphics adapter: AdapterInfo{vendor=NVIDIA, description='NVIDIA GeForce GTX 750 Ti', adapterType=0x0000031B, openglIcdFilePath='C:\Windows\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_6548260a81e093a0\nvoglv64.dll', openglIcdVersion=32.0.15.8228}
+[02:03:26] [main/WARN]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [NVIDIA_THREADED_OPTIMIZATIONS_BROKEN]
+[02:03:26] [main/WARN]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[02:03:26] [main/INFO]: Modifying process environment to apply workarounds for the NVIDIA graphics driver...
+[02:03:28] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[02:03:28] [main/INFO]: Trying GL version 4.6
+[02:03:28] [main/INFO]: Requested GL version 4.6 got version 4.6
+[02:03:28] [pool-2-thread-1/INFO]: GL info: NVIDIA GeForce GTX 750 Ti/PCIe/SSE2 GL version 4.6.0 NVIDIA 582.28, NVIDIA Corporation
+[02:03:28] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Max/AppData/Roaming/ModrinthApp/meta/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%23166!/ Service=ModLauncher Env=CLIENT
+[02:03:29] [main/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.248:client]
+[02:03:29] [main/INFO]: Found mod file "neoforge-21.1.248-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\Max\AppData\Roaming\ModrinthApp\meta\libraries\net\neoforged\neoforge\21.1.248\neoforge-21.1.248-universal.jar]], reader: mod manifest]
+[02:03:29] [main/INFO]: Found library file "~nonexistent" [locator: org.sinytra.connector.locator.ConnectorEarlyLocatorBootstrap@78054f54]
+[02:03:29] [main/INFO]: Found mod file "net.caffeinemc.sodium-neoforge-0.8.12+mc1.21.1-mod.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@561b61ed, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@561b61ed, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "fabric-renderer-api-v1-3.4.1+9125b6dc19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@561b61ed, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@561b61ed, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "fabric-api-base-0.4.42+d1308ded19.jar" [locator: net.caffeinemc.mods.sodium.service.SodiumServiceModLocator@561b61ed, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] continuity.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] explosive-enhancement.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] more-sounds.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] not-enough-animations.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] particle-effects.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] polytone.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-ambient] sound.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] entity-model-features.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] entity-texture-features.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] forgified-fabric-api.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] mafglib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] mcqoy.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] mru.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] sodium-dynamic-lights.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client-lib] yet-another-config-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] apple-skin.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] bad-optimizations.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] better-biome-blend.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] chat-heads.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] controlling.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] detail-armor-bar-reconstructed.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] ding.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] dynamic-fps.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] e4mc.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] emi-loot.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] emi.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] emixx.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] entity-culling.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] fast-paintings.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] flerovium.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] forgematica.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] immediately-fast.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] iris-flywheel-compat.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] iris.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] kerria.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] more-culling.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] mouse-tweaks.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] not-enough-recipe-book.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] reeses-sodium-options.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] resourcify.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] sodium-extra.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] status-effect-bars.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[client] zume.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] aileron.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] bells-and-whistles.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-aero-encased-pipe.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-aero-radar.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-aeronautics-compatability.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-aeronautics.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-alloyed.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-ballast.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-big-cannons.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-bits-n-bobs.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-blocks-bogies.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-cardboarded-convenience.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-coasters-simulated.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-components-and-additions.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-connected.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-deco.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-diesel-generators.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-dragons-plus.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-dyn-light.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-harmonics.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-interiors.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-pattern-schematics.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-prismatic-shine.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-radars.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-railways.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-rustic-structures.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-sable-dynamic-lights.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-shuffle-filter.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-slice-and-dice.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-smart-bounds.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-sound-of-steam.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-threaded-trains.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-ultimate-factory.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create-winery.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] create.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] gputape.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] sable-beyond.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] sable-physics-compat.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] sable.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create] tweaked_controllers.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:29] [main/INFO]: Found mod file "[core-create]aeroworks.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-create]drivebywire.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] architectury.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] balm.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] bookshelf.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] cloth-config.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] creative-core.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] cristel-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] curios.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] elysium-api.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] framework.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] fzzy-config.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] gecko-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] ichun-util.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] kiwi.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found library file "[core-lib] kotlin-for-forge.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] lithostitched.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] moonlight.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] ntgl.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] nullscape.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] octo-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] prickle.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] puzzles-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] resourceful-config.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] ritchies-projectile-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] searchables.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] sophisticated-core.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] surveyor.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] txni-lib.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] yacl.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] yungs-api.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-lib] zeta.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-optimisation] ferrite-core.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-optimisation] lithium.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-optimisation] quick-pack.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-optimization] model-fix.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] dungeons-and-taverns.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] ecologics.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] terralith.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] towns-and-towers.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] yungs-better-desert-temples.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] yungs-better-dungeons.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] yungs-better-nether-fortresses.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] yungs-better-ocean-monuments.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] yungs-better-strongholds.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core-world-generate] yungs-extras.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] aa4-atlas.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] amendments.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] antique-atlas.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] axes-are-weapons.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] companion.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] copycats.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] custom-banners.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] custom-nether-portals.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] cut-through.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] easy-anvils.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] emotecraft.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] farmers-delight.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] immersive-paintings.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] jadens-nether-expansion.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] lootr.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] modernfix.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] playerrevive.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] quark.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] ragdoll-reactions.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] reconnectible-chains.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] sable-ragdolls.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] scholar.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] scorched-guns.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] simple-voice-chat.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] sophisticated-backpacks.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] supplementaries.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] the-lost-castle.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] trashslot.jar.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] trimmed.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[core] webcam.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[optional-remove] distracting-trims.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[optional-remove] yeetus-experimentus.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] cerulean.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found library file "[server] configured-defaults.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] neo-bee-fix.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] nether-portal-fix.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] reliable-advancements.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] seamless-sleep.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] smarter-farmers.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] structure-layout-optimizer.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "[server] z-fast-noise.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "jei-1.21.1-neoforge-19.44.0.403.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "mimimod-1.21.1-4.3.0-neo.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "MinecraftYoutubePlayer-1.0-SNAPSHOT.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "xaerominimap-neoforge-1.21.1-26.4.2.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "xaeroworldmap-neoforge-1.21.1-1.45.0.jar" [locator: {mods folder locator at C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods}, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "progresspeek-1.0.2+1.21.1-neoforge-mod.jar" [parent: , locator: jarinjar, reader: mod manifest]
+[02:03:30] [main/INFO]: Found mod file "Ixeris-4.5.2+1.21.1-neoforge-mod.jar" [parent: , locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/WARN]: Attempted to select two dependency jars from JarJar which have the same identification: Nested Mod File  in Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[client] iris-flywheel-compat.jar and Nested Mod File  in Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[core-create] create.jar. Using Nested Mod File  in Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[client] iris-flywheel-compat.jar
+[02:03:32] [main/WARN]: Attempted to select two dependency jars from JarJar which have the same identification: Nested Mod File  in Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[core-create] create-dragons-plus.jar and Nested Mod File  in Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[client] more-culling.jar. Using Nested Mod File  in Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[core-create] create-dragons-plus.jar
+[02:03:32] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_renderer_api_v1. Using Mod File: 
+[02:03:32] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_block_view_api_v2. Using Mod File: 
+[02:03:32] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: cloth_config. Using Mod File: C:\Users\Max\AppData\Roaming\ModrinthApp\profiles\Unik\mods\[core-lib] cloth-config.jar
+[02:03:32] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: library:net.fabricmc.loader. Using Mod File: \~nonexistent
+[02:03:32] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_rendering_data_attachment_v1. Using Mod File: 
+[02:03:32] [main/WARN]: Attempted to select a dependency jar for JarJar which was passed in as source: fabric_api_base. Using Mod File: 
+[02:03:32] [main/INFO]: Found 97 dependencies adding them to mods collection
+[02:03:32] [main/INFO]: Found mod file "kuma-api-neoforge-21.0.8+1.21.jar" [parent: [core-lib] balm.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "codecui-neoforge-1.21.1-1.2.4.jar" [parent: [client-ambient] polytone.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.1.4.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "player-animation-lib-forge-2.0.1+1.21.1.jar" [parent: [core] emotecraft.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: [core-create] create.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-item-api-v1-11.2.0+0c57911319.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "greenlight-api-0.1.0+mc1.21.10.jar" [parent: [client] sodium-extra.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-rendering-fluids-v1-3.1.6+a51883b219.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "MixinSquared-0.3.3.jar" [parent: mixinsquared-forge-0.3.3.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-convention-tags-v1-2.1.7+7f945d5b19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "kotlinx-coroutines-core-jvm-1.11.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-convention-tags-v2-2.12.0+75d3639619.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-command-api-v2-2.2.28+36d727be19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-data-attachment-api-v1-1.4.7+26d408aa19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "veil-neoforge-1.21.1-4.1.4.jar" [parent: [core-create] sable.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.0.jar" [parent: [core-create] create-aeronautics.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "biolith-neoforge-3.0.10.jar" [parent: [core] jadens-nether-expansion.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "kotlin-stdlib-jdk7-2.4.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "kotlin-stdlib-jdk8-2.4.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-screen-api-v1-2.0.26+b4953c7419.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "forgified-fabric-api-0.115.6+2.1.0+1.21.1.jar" [parent: [core-lib] txni-lib.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-content-registries-v0-8.0.19+5e0d320019.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "kotlinx-serialization-json-jvm-1.11.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "exp4j-0.4.8.jar" [parent: [client-ambient] polytone.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "snakeyaml-2.2.jar" [parent: [core-lib] octo-lib.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.1.248-universal.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-game-rule-api-v1-1.0.53+36d727be19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-api-lookup-api-v1-1.6.72+6244b11119.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.3.jar" [parent: [core-create] sable.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found gamelibrary file "mixinsquared-neoforge-0.2.0.jar" [parent: [client] more-culling.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "imageio-metadata-3.12.0.jar" [parent: [client-lib] yet-another-config-lib.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "bendy-lib-forge-5.1.jar" [parent: [core] emotecraft.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "jcpp-1.4.14.jar" [parent: [client] iris.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "kotlin-stdlib-2.4.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "tomlkt-jvm-0.3.7.jar" [parent: [core-lib] fzzy-config.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-entity-events-v1-1.8.0+e46a02ca19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "kaleido-config-0.3.3+1.3.2.jar" [parent: [client] e4mc.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "common-io-3.12.0.jar" [parent: [client-lib] yet-another-config-lib.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-loot-api-v2-3.0.15+a3ee712d19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found gamelibrary file "mixinsquared-forge-0.3.3.jar" [parent: [core] supplementaries.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-loot-api-v3-1.0.3+333dfad919.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "conditional-mixin-neoforge-0.6.4.jar" [parent: [core-create] create-dragons-plus.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "TRansition-1.0.21-1.21.1-neoforge-SNAPSHOT.jar" [parent: [client-ambient] not-enough-animations.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "imageio-webp-3.12.0.jar" [parent: [core] immersive-paintings.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-networking-api-v1-4.3.1+30a980d919.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "kotlinx-serialization-core-jvm-1.11.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: [core-create] create.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-lifecycle-events-v1-2.6.0+e40d8add19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "imageio-core-3.12.0.jar" [parent: [core] immersive-paintings.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-key-binding-api-v1-1.0.47+62cc7ce119.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-client-tags-api-v1-1.2.0+5adff2d719.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "mvel2-2.5.2.Final.jar" [parent: [client-ambient] polytone.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-transfer-api-v1-5.4.4+6244b11119.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.248.jar" [parent: neoforge-21.1.248-universal.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-model-loading-api-v1-2.1.0+6e8f52c719.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.0.jar" [parent: [core-create] create-aeronautics.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "xaerolib-neoforge-1.21.1-1.7.1.jar" [parent: xaeroworldmap-neoforge-1.21.1-1.45.0.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-screen-handler-api-v1-1.3.91+8dbc56dd19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-resource-loader-v0-1.3.1+4ea8954419.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "TRender-1.0.15-1.21.1-neoforge-SNAPSHOT.jar" [parent: [client-ambient] not-enough-animations.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-rendering-v1-5.1.0+1a09bd5a19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-renderer-indigo-1.7.1+9125b6dc19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "kotlinx-coroutines-jdk8-1.11.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "midnightlib-1.6.9+1.21-neoforge.jar" [parent: [core-create] aileron.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "battery-2.0.0.jar" [parent: [client] dynamic-fps.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.1.4.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "Reflect-1.6.2.jar" [parent: [client] immediately-fast.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-particles-v1-4.0.2+824f924c19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "common-image-3.12.0.jar" [parent: [core] immersive-paintings.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-transitive-access-wideners-v1-6.2.0+6c854b6f19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.0.jar" [parent: [core-create] create-aeronautics.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "jankson-1.2.3.jar" [parent: [core-lib] fzzy-config.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-blockrenderlayer-v1-1.1.52+c290471319.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-block-api-v1-1.1.0+b0c22bb819.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "thedarkcolour.kfflang-5.12.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found gamelibrary file "thedarkcolour.kfflib-5.12.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-resource-conditions-api-v1-4.3.0+5bdd099819.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "glsl-transformer-3.0.0-pre3.jar" [parent: [client] iris.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "thedarkcolour.kffmod-5.12.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "gson-0.2.1.jar" [parent: [client-lib] yet-another-config-lib.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found library file "kotlin-reflect-2.4.0.jar" [parent: [core-lib] kotlin-for-forge.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: [core] supplementaries.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "neoforge.jar" [parent: [client] iris-flywheel-compat.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-item-group-api-v1-4.1.7+e324903319.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-gametest-api-v1-2.0.5+29f188ce19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-biome-api-v1-13.0.31+1e62d33c19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "json-0.2.1.jar" [parent: [client-lib] yet-another-config-lib.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-registry-sync-v0-5.3.2+f9aace1619.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-recipe-api-v1-5.0.16+59440bcc19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-object-builder-api-v1-15.2.1+cc242efd19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-sound-api-v1-1.0.23+10b84f8419.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "lodestone-1.21.1-1.8.2.525.jar" [parent: [core] jadens-nether-expansion.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-message-api-v1-6.0.14+6a754fce19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found library file "common-lang-3.12.0.jar" [parent: [core] immersive-paintings.jar, locator: jarinjar]
+[02:03:32] [main/INFO]: Found mod file "fabric-data-generation-api-v1-20.3.0+3e2bcb4b19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-tag-api-v1-1.3.0+3e2bcb4b19.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:32] [main/INFO]: Found mod file "fabric-events-interaction-v0-0.7.14+86e0887119.jar" [parent: [client-lib] forgified-fabric-api.jar, locator: jarinjar, reader: mod manifest]
+[02:03:33] [main/INFO]: Fabric mod metadata not found in jar core.lib.kotlin._for.forge, ignoring
+[02:03:33] [main/INFO]: Dependency resolution found 5 candidates to load
+[02:03:34] [main/INFO]: Found gamelibrary file "[core-lib] surveyor$kaleido-config-0.3.1+1.3.2_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5]
+[02:03:34] [main/INFO]: Found mod file "[core] aa4-atlas_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5]
+[02:03:34] [main/INFO]: Found mod file "[core] antique-atlas_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5]
+[02:03:34] [main/INFO]: Found mod file "[client-ambient] continuity_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5]
+[02:03:34] [main/INFO]: Found mod file "[core-lib] surveyor_mapped_moj_1.21.1.jar" [locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5]
+[02:03:34] [main/INFO]: Found 2 dependencies adding them to mods collection
+[02:03:34] [main/INFO]: Found mod file "org.sinytra.connector-2.0.0-beta.15+1.21.1-mod.jar" [parent: , locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5, reader: mod manifest]
+[02:03:34] [main/INFO]: Found gamelibrary file "runtime-1.0.0+1.21.1.jar" [parent: , locator: org.sinytra.connector.locator.ConnectorLocator@6f94a5a5, reader: mod manifest]
+[02:03:34] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		AA4 Atlas 1.1.2 (aa4_atlas)
+		AeronauticsCompat 1.1.3 (aeronauticscompat)
+		Aileron 1.21.1-neoforge-1.1.4 (aileron)
+		Alloyed 3.0.7+1.21.1 (alloyed)
+		Amendments 1.21-2.1.7 (amendments)
+		Antique Atlas 3.1.2_1.21 (antique_atlas)
+		AppleSkin 3.0.9+mc1.21 (appleskin)
+		Architectury 13.0.11 (architectury)
+		Axes Are Weapons 1.10.2 (axesareweapons)
+		BadOptimizations 2.4.1 (badoptimizations)
+		Balm 21.0.63 (balm)
+		Barebones McQoy 0.4.1+neo-1.21 (mcqoy)
+		Bendy lib 5.1 (bendylib)
+		Better Biome Blend 1.4.1 (betterbiomeblend)
+		Biolith 3.0.10 (biolith)
+		Bookshelf 21.1.81 (bookshelf)
+		Cerulean 1.0.0 (cerulean)
+		Chat Heads 0.15.3 (chat_heads)
+		Cloth Config v15 API 15.0.140 (cloth_config)
+		CodecUI 1.21.1-1.2.4 (codecui)
+		Companion 0.0NONE (companion)
+		conditional mixin 0.6.4 (conditional_mixin)
+		Configured Defaults 21.1.3 (configureddefaults)
+		Continuity 3.0.0_1.21.neoforge (continuity)
+		Controlling 19.0.5 (controlling)
+		Create 6.0.10 (create)
+		Create Aero Radar 0.1.1-1.21.1 (create_aero_radar)
+		Create Aeronautics 1.3.0 (aeronautics_bundled)
+		Create Aeronautics 1.3.0 (aeronautics)
+		Create Aeronautics: Encased Fluid Pipes 1.0.7 (aeroencasedpipe)
+		Create Big Cannons 5.11.7 (createbigcannons)
+		Create Bits 'n' Bobs 0.0.44 (bits_n_bobs)
+		Create Deco 2.1.3 (createdeco)
+		Create Diesel Generators 1.21.1-1.3.14 (createdieselgenerators)
+		Create Dynamic Lights 2.3.1-sodium-sable (createdynlight)
+		Create Harmonics 1.1.7 (createharmonics)
+		Create Offroad 1.3.0 (offroad)
+		Create Shuffle Filter 2.1.1 (createshufflefilter)
+		Create Simulated 1.3.0 (simulated)
+		Create Slice & Dice 4.2.4 (sliceanddice)
+		Create Tweaked Controllers 1.21.1-1.2.7 (create_tweaked_controllers)
+		Create: Aeroworks 1.4.2 (aeroworks)
+		Create: Ballast 0.1.0 (ballastmod)
+		Create: Bells & Whistles 0.4.7-1.21.1 (bellsandwhistles)
+		Create: Blocks & Bogies 1.0.7 (create_bb)
+		Create: Cardboarded Conveynience 1.0.0 (cardboarded_conveynience)
+		Create: Coasters Simulated 0.1.2 (simulatedcoasters)
+		Create: Components and Additions 2.3 (create_ca)
+		Create: Connected 1.3.2-mc1.21.1 (create_connected)
+		Create: Copycats+ 3.0.4+mc.1.21.1-neoforge (copycats)
+		Create: Dragons Plus 1.11.2b (create_dragons_plus)
+		Create: Interiors 0.6.1 (interiors)
+		Create: Pattern Schematics 2.0.10 (create_pattern_schematics)
+		Create: Prismatic Shine 1.2.2 (createprism)
+		Create: Radars 0.4.9.4-1.21.1 (create_radar)
+		Create: Rustic Structures 1.0.1 (create_rustic_structures)
+		Create: Smart Bounds 1.0.0 (smart_bounds)
+		Create: Sound of Steam 0.8.2+1.21.1 (pipeorgans)
+		Create: Steam 'n' Rails 1.21.1 0.2.1+neoforge-mc1.21.1 (railways)
+		Create: Threaded Trains 1.0.0 (createthreadedtrains)
+		Create: Ultimate Factory 2.2.4 (create_ultimate_factory)
+		Create: Winery 2.0.2 (create_winery)
+		CreativeCore 2.13.41 (creativecore)
+		Cristel Lib 3.1.7 (cristellib)
+		Curios API 9.5.1+1.21.1 (curios)
+		Custom Banners 1.0.0 (custom_banners)
+		Custom Nether Portals 1.0.0 (custom_nether_portals)
+		Cut Through 21.1.0 (cutthrough)
+		Detail Armor Bar Reconstructed 5.0.2 (detailab)
+		Ding 1.5.0 (ding)
+		DistractingTrims 21.1.1 (distractingtrims)
+		Drive By Wire 0.3.0 (drivebywire)
+		Dungeons and Taverns 1-v4.4.4 (mr_dungeons_andtaverns)
+		Dynamic FPS 3.11.4 (dynamic_fps)
+		e4mc 6.2.0 (e4mc)
+		Easy Anvils 21.1.0 (easyanvils)
+		Ecologics 2.3.7 (ecologics)
+		Elysium-API 2.0.0 (elysium_api)
+		EMI 1.1.24+1.21.1+neoforge (emi)
+		EMI Loot 0.7.9+1.21+neoforge (emi_loot)
+		EMI++ 2.1.0 (emixx)
+		Emotecraft 2.4.12 (emotecraft)
+		Entity Model Features 3.2.4 (entity_model_features)
+		Entity Texture Features 7.1 (entity_texture_features)
+		EntityCulling 1.10.5 (entityculling)
+		Explosive Enhancement 1.1.2 (explosiveenhancement)
+		Farmer's Delight 1.3.2 (farmersdelight)
+		Fast Noise Mod 1.0.13+1.21.1+neoforge (zfastnoise)
+		Fast Paintings 1.21-1.3.0 (fastpaintings)
+		Ferrite Core 7.0.3 (ferritecore)
+		Flerovium 1.1.2 (flerovium)
+		Flywheel 1.0.6 (flywheel)
+		Forgematica 0.4.2+mc1.21.1 (forgematica)
+		Forgified Fabric API 0.116.14+2.3.0+1.21.1 (fabric_api)
+		Forgified Fabric API Base 0.4.42+d1308ded19 (fabric_api_base)
+		Forgified Fabric API Lookup API (v1) 1.6.72+6244b11119 (fabric_api_lookup_api_v1)
+		Forgified Fabric Biome API (v1) 13.0.31+1e62d33c19 (fabric_biome_api_v1)
+		Forgified Fabric Block API (v1) 1.1.0+b0c22bb819 (fabric_block_api_v1)
+		Forgified Fabric BlockRenderLayer Registration (v1) 1.1.52+c290471319 (fabric_blockrenderlayer_v1)
+		Forgified Fabric BlockView API (v2) 1.0.10+9afaaf8c19 (fabric_block_view_api_v2)
+		Forgified Fabric Client Tags 1.2.0+5adff2d719 (fabric_client_tags_api_v1)
+		Forgified Fabric Command API (v2) 2.2.28+36d727be19 (fabric_command_api_v2)
+		Forgified Fabric Content Registries (v0) 8.0.19+5e0d320019 (fabric_content_registries_v0)
+		Forgified Fabric Convention Tags 2.1.7+7f945d5b19 (fabric_convention_tags_v1)
+		Forgified Fabric Convention Tags (v2) 2.12.0+75d3639619 (fabric_convention_tags_v2)
+		Forgified Fabric Data Attachment API (v1) 1.4.7+26d408aa19 (fabric_data_attachment_api_v1)
+		Forgified Fabric Data Generation API (v1) 20.3.0+3e2bcb4b19 (fabric_data_generation_api_v1)
+		Forgified Fabric Entity Events (v1) 1.8.0+e46a02ca19 (fabric_entity_events_v1)
+		Forgified Fabric Events Interaction (v0) 0.7.14+86e0887119 (fabric_events_interaction_v0)
+		Forgified Fabric Game Rule API (v1) 1.0.53+36d727be19 (fabric_game_rule_api_v1)
+		Forgified Fabric Game Test API (v1) 2.0.5+29f188ce19 (fabric_gametest_api_v1)
+		Forgified Fabric Item API (v1) 11.2.0+0c57911319 (fabric_item_api_v1)
+		Forgified Fabric Item Group API (v1) 4.1.7+e324903319 (fabric_item_group_api_v1)
+		Forgified Fabric Key Binding API (v1) 1.0.47+62cc7ce119 (fabric_key_binding_api_v1)
+		Forgified Fabric Lifecycle Events (v1) 2.6.0+e40d8add19 (fabric_lifecycle_events_v1)
+		Forgified Fabric Loot API (v2) 3.0.15+a3ee712d19 (fabric_loot_api_v2)
+		Forgified Fabric Loot API (v3) 1.0.3+333dfad919 (fabric_loot_api_v3)
+		Forgified Fabric Message API (v1) 6.0.14+6a754fce19 (fabric_message_api_v1)
+		Forgified Fabric Model Loading API (v1) 2.1.0+6e8f52c719 (fabric_model_loading_api_v1)
+		Forgified Fabric Networking API (v1) 4.3.1+30a980d919 (fabric_networking_api_v1)
+		Forgified Fabric Object Builder API (v1) 15.2.1+cc242efd19 (fabric_object_builder_api_v1)
+		Forgified Fabric Particles (v1) 4.0.2+824f924c19 (fabric_particles_v1)
+		Forgified Fabric Recipe API (v1) 5.0.16+59440bcc19 (fabric_recipe_api_v1)
+		Forgified Fabric Registry Sync (v0) 5.3.2+f9aace1619 (fabric_registry_sync_v0)
+		Forgified Fabric Renderer - Indigo 1.7.1+9125b6dc19 (fabric_renderer_indigo)
+		Forgified Fabric Renderer API (v1) 3.4.1+9125b6dc19 (fabric_renderer_api_v1)
+		Forgified Fabric Rendering (v1) 5.1.0+1a09bd5a19 (fabric_rendering_v1)
+		Forgified Fabric Rendering Data Attachment (v1) 0.3.48+73761d2e19 (fabric_rendering_data_attachment_v1)
+		Forgified Fabric Rendering Fluids (v1) 3.1.6+a51883b219 (fabric_rendering_fluids_v1)
+		Forgified Fabric Resource Conditions API (v1) 4.3.0+5bdd099819 (fabric_resource_conditions_api_v1)
+		Forgified Fabric Resource Loader (v0) 1.3.1+4ea8954419 (fabric_resource_loader_v0)
+		Forgified Fabric Screen API (v1) 2.0.26+b4953c7419 (fabric_screen_api_v1)
+		Forgified Fabric Screen Handler API (v1) 1.3.91+8dbc56dd19 (fabric_screen_handler_api_v1)
+		Forgified Fabric Sound API (v1) 1.0.23+10b84f8419 (fabric_sound_api_v1)
+		Forgified Fabric Tag API (v1) 1.3.0+3e2bcb4b19 (fabric_tag_api_v1)
+		Forgified Fabric Transfer API (v1) 5.4.4+6244b11119 (fabric_transfer_api_v1)
+		Forgified Fabric Transitive Access Wideners (v1) 6.2.0+6c854b6f19 (fabric_transitive_access_wideners_v1)
+		Framework 0.13.11 (framework)
+		Fzzy Config 0.7.6+1.21+neoforge (fzzy_config)
+		GeckoLib 4 4.9.2 (geckolib)
+		GPUTape 1.0.2 (gpu_tape)
+		iChunUtil 1.0.3 (ichunutil)
+		ImmediatelyFast 1.6.11+1.21.1 (immediatelyfast)
+		Immersive Paintings 0.7.8 (immersive_paintings)
+		Iris 1.8.14-beta.1+mc1.21.1 (iris)
+		Iris Flywheel Compat 2.4.0 (irisflw)
+		Ixeris 4.5.2+1.21.1-neoforge (ixeris)
+		Jaden's Nether Expansion 2.4.0 (netherexp)
+		Just Enough Items 19.44.0.403 (jei)
+		Kerria 1.3.2+1.21.1-neoforge (kerria)
+		Kiwi Library 15.8.7+neoforge (kiwi)
+		Kotlin For Forge 5.12.0 (kotlinforforge)
+		KumaAPI 21.0.8 (kuma_api)
+		Lithium 0.15.4+mc1.21.1 (lithium)
+		Lithostitched 1.7.13 (lithostitched)
+		Lodestone 1.8.2 (lodestone)
+		Lootr 1.21.1-1.11.37.122 (lootr)
+		MaFgLib 0.4.3+mc1.21.1 (mafglib)
+		MidnightLib 1.6.9 (midnightlib)
+		MIMI Mod 1.21.1-4.3.0-neo (mimi)
+		Minecraft 1.21.1 (minecraft)
+		MinecraftYoutubePlayer 0.0NONE (minecraftyoutubeplayer)
+		Model Gap Fix 1.21-1.10 (modelfix)
+		ModernFix 5.27.20+mc1.21.1 (modernfix)
+		Moonlight Lib 1.21.1-3.1.1 (moonlight)
+		More Culling 1.0.8 (moreculling)
+		More Sounds 1.21.x-0.3.0-beta (more_sounds)
+		Mouse Tweaks 2.26.1 (mousetweaks)
+		MRU 1.0.31+1.21.1 (mru)
+		Neo Bee Fix 2.0.1 (neobeefix)
+		NeoForge 21.1.248 (neoforge)
+		NetherPortalFix 21.1.1 (netherportalfix)
+		Not Enough Recipe Book 0.4.3 (nerb)
+		NotEnoughAnimations 1.12.4 (notenoughanimations)
+		NukaTeam's Gun Lib 3.1.8 (ntgl)
+		Nullscape 1.2.14 (nullscape)
+		OctoLib 0.6.2 (octolib)
+		Particle Effects 1.5.0+1.21.1+neoforge (particle_effects)
+		Player Animator 2.0.1+1.21.1 (playeranimator)
+		PlayerRevive 2.1.0 (playerrevive)
+		Polytone 1.21-3.10.0 (polytone)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		PrickleMC 21.1.11 (prickle)
+		Progress Peek 1.0.2+1.21.1-neoforge (progresspeek)
+		Puzzles Lib 21.1.52 (puzzleslib)
+		Quark 4.1-482 (quark)
+		quick-pack 1.3.3 (quick_pack)
+		Ragdoll Reactions 0.7.0 (ragdoll_reactions)
+		Reconnectible Chains 2.2.5 (connectiblechains)
+		Reese's Sodium Options 2.2.3+mc1.21.1 (reeses_sodium_options)
+		Reliable Advancements 4.0.2 (reliable_advancements)
+		Resourcefulconfig 3.0.11 (resourcefulconfig)
+		Resourcify 1.8.5 (resourcify)
+		Ritchie's Projectile Library 2.1.2 (ritchiesprojectilelib)
+		Sable 2.0.3 (sable)
+		Sable Beyond 0.5.0 (sable_beyond)
+		Sable Companion 1.6.0 (sablecompanion)
+		Sable Ragdolls 0.7.5 (sable_player_ragdoll)
+		Sable: Physics Compat 1.3.0 (sablephysicscompat)
+		Scholar 1.2.3 (scholar)
+		Scorched Guns 1.5 (scguns)
+		Seamless Sleep 2.5.3 (seamlesssleep)
+		Searchables 1.0.2 (searchables)
+		Simple Voice Chat 1.21.1-2.6.21 (voicechat)
+		Sinytra Connector 2.0.0-beta.15+1.21.1 (connector)
+		Smarter Farmers 1.21-2.2.4 (smarterfarmers)
+		Sodium 0.8.12+mc1.21.1 (sodium)
+		Sodium Dynamic Lights 1.0.9 (sodiumdynamiclights)
+		Sodium Extra 0.9.3+mc1.21.1 (sodium_extra)
+		Sophisticated Backpacks 3.25.72 (sophisticatedbackpacks)
+		Sophisticated Core 1.4.79 (sophisticatedcore)
+		Sounds 2.4.22+lts (sounds)
+		Status Effect Bars 1.0.2 (statuseffectbars)
+		Structure Layout Optimizer 1.0.12 (structure_layout_optimizer)
+		Supplementaries 1.21.1-3.8.3 (supplementaries)
+		Surveyor Map Framework 1.2.4_1.21 (surveyor)
+		Terralith 2.6.2 (terralith)
+		The Lost Castle 2.1.0 (tlc)
+		Towns and Towers 1.13.9 (t_and_t)
+		TRansition 1.0.21 (transition)
+		TrashSlot 21.1.11 (trashslot)
+		TRender 1.0.15 (trender)
+		Trimmed 3.0.0 (trimmed)
+		TxniLib 1.0.24 (txnilib)
+		Veil 4.1.4 (veil)
+		Webcam 4.4.0-1.21.1 (webcam)
+		Xaero's Minimap 26.4.2 (xaerominimap)
+		Xaero's World Map 1.45.0 (xaeroworldmap)
+		XaeroLib 1.7.1 (xaerolib)
+		Yeetus Experimentus 87.0.0 (yeetusexperimentus)
+		YetAnotherConfigLib 3.8.2+1.21.1-neoforge (yet_another_config_lib_v3)
+		YUNG's API 1.21.1-NeoForge-5.1.6 (yungsapi)
+		YUNG's Better Desert Temples 1.21.1-NeoForge-4.1.5 (betterdeserttemples)
+		YUNG's Better Dungeons 1.21.1-NeoForge-5.1.4 (betterdungeons)
+		YUNG's Better Nether Fortresses 1.21.1-NeoForge-3.1.5 (betterfortresses)
+		YUNG's Better Ocean Monuments 1.21.1-NeoForge-4.1.2 (betteroceanmonuments)
+		YUNG's Better Strongholds 1.21.1-NeoForge-5.1.3 (betterstrongholds)
+		YUNG's Extras 1.21.1-NeoForge-5.1.1 (yungsextras)
+		Zeta 1.1-40 (zeta)
+		Zume 1.2.2 (zume)
+[02:03:34] [main/ERROR]: Access transformer file accesstransformer.cfg provided by mod sodium_extra does not exist!
+[02:03:34] [main/ERROR]: Access transformer file accesstransformer.cfg provided by mod irisflw does not exist!
+[02:03:34] [main/INFO]: Applying default files...
+[02:03:34] [main/INFO]: Successfully made module authlib transformable
+[02:03:34] [main/INFO]: Successfully made module brigadier transformable
+[02:03:34] [main/INFO]: Loading coremod script-engine for [xaerominimap, xaeroworldmap]
+[02:03:38] [main/INFO]: Compatibility level set to JAVA_17
+[02:03:38] [main/INFO]: Compatibility level set to JAVA_21
