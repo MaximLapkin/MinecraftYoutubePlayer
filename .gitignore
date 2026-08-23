@@ -1,50 +1,238 @@
-```
+# Minecraft Development
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
 # Dependencies
-.gradle/
 node_modules/
+libs/
+lib/
 
 # Build artifacts
 build/
 dist/
 target/
+out/
+bin/
+obj/
+release/
+debug/
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-.venv/
+.Python
+env/
 venv/
-.env
-.env.local
-*.env.*
+.venv/
+.ENV
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+.DS_Store
+Thumbs.db
 
 # Java
 *.class
 *.jar
 *.war
 *.ear
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+target/
+build/
+.gradle/
+!gradle-wrapper.properties
 
-# Logs
-*.log
+# Gradle
+.gradle
+gradle-app.setting
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Editors
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
+*~
+.DS_Store
+Thumbs.db
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
+# Environment
+.env
+.env.local
+.env.dev
+.env.prod
+.env.backup
+.env.example
+.env.sample
+.env.template
+.env.default
 
 # Testing
+coverage/
+htmlcov/
 .pytest_cache/
 .mypy_cache/
-```
+.hypothesis/
+*.pot
+*.po
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+Icon?
+VolumeIcon.icns
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary files
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.plist
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Minecraft specific
+.run/
+.gradle/
+!gradle-wrapper.properties
+assets/
+resources/
+config/
+
+# Fabric/Forge
+fabric.mod.json
+forge-*.jar
+*.jar.backup
+mods/
+libraries/
+
+# Mixin debug
+mixin.out/
+mixin.refmap.json
+
+# Client-specific
+client/
+server/
